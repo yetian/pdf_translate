@@ -1,0 +1,18 @@
+# LM Studio API 配置
+api:
+  base_url: "http://localhost:1234/v1"
+  api_key: "lm-studio"  # LM Studio 不需要真实 key，但需要提供值
+  model: ""  # LM Studio 中加载的模型名称
+
+# LLM 参数配置
+llm:
+  temperature: 0.3      # 低值保证翻译一致性
+  top_p: 0.9            # 核采样
+  max_tokens: 4096      # 最大输出token数
+
+# 默认翻译设置
+translation:
+  source_language: "" # e.g. German
+  target_language: "" # e.g. Chinese
+  max_workers: 8        # 并发线程数
+  batch_size: 10        # 每次请求包含的文本块数量
